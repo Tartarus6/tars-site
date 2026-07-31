@@ -1,18 +1,19 @@
 <script lang="ts">
-	import ButtonComponent from './ButtonComponent.svelte';
+	import type { ClassValue } from 'svelte/elements';
 	import type { Snippet } from 'svelte';
+
+	import ButtonComponent from './ButtonComponent.svelte';
 
 	interface Props {
 		title: string;
-		class?: string;
+		class?: ClassValue;
 		children?: Snippet;
 	}
 
 	let props: Props = $props();
-	const rootClass = $derived(`terminal-component w-full pb-2 ${props.class ?? ''}`);
 </script>
 
-<div class={rootClass}>
+<div class="terminal-component w-full pb-2 {props.class}">
 	<ButtonComponent>
 		<div class="grid w-full grid-cols-1">
 			<div class="mb-2 grid grid-cols-[auto_1fr]">

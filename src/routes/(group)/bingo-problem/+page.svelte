@@ -3,6 +3,10 @@
 	import TerminalComponent from '$lib/TerminalComponent.svelte';
 	import BingoIconComponent from '$lib/BingoIconComponent.svelte';
 	import katex from 'katex';
+	import BingoComponent from '$lib/BingoComponent.svelte';
+
+	let bingoSize = $state(5);
+	let bingoItems = $derived(Array(bingoSize * bingoSize).fill(''));
 </script>
 
 <div class="flex w-full place-content-center">
@@ -35,7 +39,7 @@
 
 		<!-- Example -->
 		<div
-			class="bg-tarblue-900/30 border-tarblue-700 grid w-full grid-cols-1 gap-4 rounded-xl border-2 p-4 lg:grid-cols-[1fr_auto] lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0"
+			class="bg-tarblue-900/30 border-tarblue-700 grid w-full grid-cols-1 gap-4 rounded-xl border-2 p-4 lg:grid-cols-[1fr_auto]"
 		>
 			<TerminalComponent title="an example">
 				<p>Here's one example valid bingo board for {@html katex.renderToString('n=5')}</p>
@@ -156,7 +160,7 @@
 
 		<!-- Issue #1 -->
 		<div
-			class="bg-tarblue-900/30 border-tarblue-700 grid w-full grid-cols-1 gap-4 rounded-xl border-2 p-4 lg:grid-cols-[1fr_auto] lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0"
+			class="bg-tarblue-900/30 border-tarblue-700 grid w-full grid-cols-1 gap-4 rounded-xl border-2 p-4 lg:grid-cols-[1fr_auto]"
 		>
 			<TerminalComponent title="dang it...">
 				<p>Some of the permutations our method generates are invalid</p>
@@ -335,7 +339,7 @@
 
 		<!-- OBJECTION (a.k.a Issue #2) -->
 		<div
-			class="bg-tarblue-900/30 border-tarblue-700 grid w-full grid-cols-1 gap-4 rounded-xl border-2 p-4 lg:grid-cols-[1fr_auto] lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0"
+			class="bg-tarblue-900/30 border-tarblue-700 grid w-full grid-cols-1 gap-4 rounded-xl border-2 p-4 lg:grid-cols-[1fr_auto]"
 		>
 			<TerminalComponent title="objection!">
 				<p>
@@ -519,5 +523,16 @@
 			</p>
 			<p>but a closed form solutions has evaded me thus far</p>
 		</TerminalComponent>
+		<div
+			class="bg-tarblue-900/30 border-tarblue-700 flex w-full flex-col items-center gap-4 rounded-xl border-2 p-4"
+		>
+			<ButtonComponent>
+				<div class="flex flex-col gap-2">
+					<h3>Board Size: {bingoSize}</h3>
+					<input bind:value={bingoSize} type="range" min={3} max={11} step={2} />
+				</div>
+			</ButtonComponent>
+			<BingoComponent items={bingoItems} boardSize={bingoSize} filled={true}></BingoComponent>
+		</div>
 	</div>
 </div>

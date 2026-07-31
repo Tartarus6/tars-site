@@ -5,9 +5,9 @@ export const load: PageLoad = ({ params }) => {
 		items: [
 			'Definition of Leadership',
 			'Throw Under Bus',
-			'I am not Ops',
-			'Put Myself Out of a Job',
-			'____ is Smarter Than Me',
+			"You're frozen/breaking up",
+			'Machine speed',
+			'Give you X minutes back',
 			'Double Click On',
 			'Circle Back',
 			'Keep Me Honest',
@@ -18,13 +18,12 @@ export const load: PageLoad = ({ params }) => {
 			'Gerald F-bombs',
 			'VOLT',
 			'Art of the Possible',
-			'WTF comment from Troy',
+			'Bandwidth',
 			'Can You See My Screen?',
-			'Off Mute Faux Pas',
+			'Off/On mute faux pas',
 			'You go first, No you go first',
 			'Norming on...',
-			'I work for you',
-			'Bandwidth',
+			'Agentic',
 			'Low-hanging fruit',
 			'Buy-in',
 			'Drink the Kool-aid',
@@ -33,7 +32,14 @@ export const load: PageLoad = ({ params }) => {
 			'The (Slide) Deck',
 			'Wheelhouse or Bailiwicks',
 			'Good idea fairy',
-			'Give it another minute'
+			'Give it another minute',
+			'Take/discuss it offline',
+
+			'I work for you',
+			'Put myself out of a job',
+			'WTF comment from Troy',
+			'____ is smarter than me',
+			'I am not Ops',
 		]
 	};
 };

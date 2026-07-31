@@ -1,35 +1,37 @@
 <script lang="ts">
+	import type { ClassValue } from 'svelte/elements';
 	import ButtonComponent from './ButtonComponent.svelte';
 
 	interface Props {
 		children: () => any;
-		flipped: string;
+		flipped: boolean;
 		title: string;
 		content: string;
 		href: string;
+		class?: ClassValue;
 	}
 
-	let { children, flipped = 'false', title = '', content = '', href }: Props = $props();
+	let props: Props = $props();
 </script>
 
 <div class="card-component">
-	<a {href}>
+	<a href={props.href}>
 		<ButtonComponent button={true}>
 			<div class="card-content w-full">
 				<div
-					class="icon-container size-36 p-2 max-[30rem]:size-28 {flipped === 'true'
+					class="icon-container size-36 p-2 max-[30rem]:size-28 {props.flipped
 						? 'float-right ml-4'
 						: 'float-left mr-4'}"
 				>
 					<div class="h-full w-full overflow-hidden">
-						{@render children()}
+						{@render props.children()}
 					</div>
 				</div>
 				<div class="content-text">
-					<h3 class="mb-2 text-[1.5em] font-extrabold {flipped === 'true' ? 'text-right' : ''}">
-						{title}
+					<h3 class="mb-2 text-[1.5em] font-extrabold {props.flipped ? 'text-right' : ''}">
+						{props.title}
 					</h3>
-					<p class="text-lg {flipped === 'true' ? 'text-right' : ''}">{content}</p>
+					<p class="text-lg {props.flipped ? 'text-right' : ''}">{props.content}</p>
 				</div>
 			</div>
 		</ButtonComponent>

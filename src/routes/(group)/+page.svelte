@@ -126,7 +126,7 @@
 	{#each cards as card, i}
 		<div class="nav-card {i % 2 === 0 ? '' : 'justify-self-end'}">
 			<CardComponent
-				flipped={i % 2 === 1 ? 'true' : 'false'}
+				flipped={i % 2 === 1 ? true : false}
 				title={card.title}
 				content={card.content}
 				href={card.href}
