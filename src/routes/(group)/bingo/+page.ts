@@ -34,12 +34,6 @@ export const load: PageLoad = ({ params }) => {
 			'Good idea fairy',
 			'Give it another minute',
 			'Take/discuss it offline',
-
-			'I work for you',
-			'Put myself out of a job',
-			'WTF comment from Troy',
-			'____ is smarter than me',
-			'I am not Ops',
 		]
 	};
 };
