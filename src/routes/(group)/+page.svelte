@@ -7,6 +7,7 @@
 	import IconDesmos from '$lib/icon_desmos.svg?raw';
 	import IconSlimepedia from '$lib/iconSlimePink.svg?raw';
 	import IconHiby from '$lib/icon_hiby.svg?raw';
+	import IconVectorizor from '$lib/icon_vectorizor.svg?raw';
 	import BingoIconComponent from '$lib/BingoIconComponent.svelte';
 	import type { Component } from 'svelte';
 
@@ -19,18 +20,25 @@
 
 	const cards: Cards = [
 		{
+			title: 'HiBy Modding',
+			content:
+				"HiBy is a company that makes modern MP3 players. This project is working on cracking the firmware of HiBy's linux devices as well as developing custom modded firmware for them.",
+			icon: IconHiby,
+			href: 'https://github.com/hiby-modding'
+		},
+		{
+			title: 'The Vectorizor',
+			content:
+				"I made a website that uses the power of WebGPU to Vectorize images. It all runs on the user's computer on the website. This project combines a lot of image processing techniques without using any machine learning.",
+			icon: IconVectorizor,
+			href: 'https://vectorizor.tartarus6.com'
+		},
+		{
 			title: 'Slimepedia',
 			content:
 				"I made a very, VERY, faithful recreation of the Slimepedia from the game Slime Rancher 2. It acts as a wiki built into the game, and now it's built into my website. (Sound Recommended)",
 			icon: IconSlimepedia,
 			href: 'https://slimepedia.tartarus6.com'
-		},
-		{
-			title: 'HiBy OS Crack',
-			content:
-				"HiBy is a company that makes modern MP3 players. This project is working on cracking the firmware of HiBy's linux devices as well as developing custom modded firmware for them.",
-			icon: IconHiby,
-			href: 'https://github.com/hiby-modding'
 		},
 		{
 			title: 'Sphere Surface Area',
