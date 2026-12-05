@@ -113,7 +113,7 @@
 	];
 </script>
 
-<div class="nav-card mx-auto mb-32 grid grid-cols-1 place-items-center">
+<div class="nav-card mx-auto mb-12 grid grid-cols-1 place-items-center">
 	<TerminalComponent title="hi!">
 		<p>hello</p>
 		<p>my name is Tar!</p>

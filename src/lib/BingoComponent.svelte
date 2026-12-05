@@ -209,7 +209,7 @@
 <span class="text-tarred-100 mb-8 text-6xl">Bingos: {bingoCount}</span>
 
 <div
-	class="grid max-w-[40em] {props.class}"
+	class="grid max-w-[40em] w-full {props.class}"
 	style="grid-template-columns: repeat({props.boardSize}, 1fr);"
 >
 	{#each Array(props.boardSize * props.boardSize) as _, index}
